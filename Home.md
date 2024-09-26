@@ -1,3 +1,8 @@
-Welcome to the discmoji wiki!
+# discmoji
 
-This wiki page is going to be used for milestones, development updates, and also maybe some actual documentation sprinkled in!
+Well, it looks like you stumbled upon this page!
+
+**_What is this for?_**
+  - This wiki is for providing documentation for the discmoji library!
+
+> ## DOCUMENTATION ANNOUNCEMENTS
